@@ -16,7 +16,7 @@ streamlit run app.py
 ```
 
 `veri/` klasöründe ham veri değil, önceden hesaplanmış özet tablolar bulunur. Öneri mantığı `oneri.py` içindedir;
-ölçümler de aynı dosya kullanılarak yapılmıştır. CENG468, Oğuzhan Güneş (23255025).
+ölçümler de aynı dosya kullanılarak yapılmıştır. CENG468, Oğuzhan Güneş.
 
 ## Veri kaynağı
 

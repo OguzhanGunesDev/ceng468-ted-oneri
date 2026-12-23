@@ -1,4 +1,4 @@
-"""TED 2022 CPV öneri uygulaması. CENG468 projesi, Oğuzhan Güneş (23255025)."""
+"""TED 2022 CPV öneri uygulaması. CENG468 projesi, Oğuzhan Güneş."""
 
 import json
 from html import escape
@@ -569,7 +569,7 @@ def sayfa_nasil() -> None:
     st.html(html)
     bolum("Veri", f"TED 2022, Avrupa Birliği kamu ihale ilanları. Eğitimde {sayi(meta['train_notices'])} ilan ve {sayi(meta['catalog_cpvs'])} "
           "CPV kategorisi var. EASEᴿ: Steck, 2019, “Embarrassingly Shallow Autoencoders for Sparse Data”.")
-    st.caption("CENG468 Veri Madenciliği · Oğuzhan Güneş · 23255025")
+    st.caption("CENG468 Veri Madenciliği · Oğuzhan Güneş")
 
 
 SAYFALAR = {"Öneri al": sayfa_oneri, "Sepetini kur": sayfa_sepet, "Karşılaştır": sayfa_karsilastir, "Nasıl çalışır": sayfa_nasil}
