@@ -1,0 +1,8 @@
+{
+  "train_notices": 202989,
+  "test_notices": 68351,
+  "catalog_cpvs": 8361,
+  "apriori_rules_stored": 1078,
+  "item_cf_edges_stored": 112664,
+  "content_edges_stored": 292635
+}

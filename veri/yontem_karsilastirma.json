@@ -1,0 +1,273 @@
+{
+  "test_ilan": 27003,
+  "tohum_cpv": 3314,
+  "ayar": {
+    "destek": 0.002,
+    "guven": 0.1,
+    "lift": 1.2,
+    "siralama": "lift",
+    "olcu": "cosine",
+    "min_ortak": 5,
+    "min_sim": 0.05,
+    "metin": "hiyerarsi",
+    "min_metin": 0.1,
+    "lambda": 1000,
+    "min_ease": 0.001,
+    "ease_ortak": 0,
+    "hiyerarsi": true
+  },
+  "metrik": {
+    "temiz": {
+      "apriori": {
+        "users": 27003,
+        "hit_at_10": 0.019146,
+        "recall_at_10": 0.011096,
+        "precision_at_10": 0.001944,
+        "ndcg_at_10": 0.012385,
+        "coverage_at_10": 0.002631,
+        "recommended_unique_items": 22,
+        "hierarchy_pair_rate_at_10": 0.0,
+        "empty_rec_rate": 0.930008,
+        "kapsam": 0.069992
+      },
+      "cf": {
+        "users": 27003,
+        "hit_at_10": 0.287709,
+        "recall_at_10": 0.156496,
+        "precision_at_10": 0.041592,
+        "ndcg_at_10": 0.134896,
+        "coverage_at_10": 0.351513,
+        "recommended_unique_items": 2939,
+        "hierarchy_pair_rate_at_10": 0.0,
+        "empty_rec_rate": 0.103914,
+        "kapsam": 0.896086
+      },
+      "icerik": {
+        "users": 27003,
+        "hit_at_10": 0.148354,
+        "recall_at_10": 0.076379,
+        "precision_at_10": 0.01875,
+        "ndcg_at_10": 0.055439,
+        "coverage_at_10": 0.695611,
+        "recommended_unique_items": 5816,
+        "hierarchy_pair_rate_at_10": 0.0,
+        "empty_rec_rate": 0.003629,
+        "kapsam": 0.996371
+      },
+      "ease": {
+        "users": 27003,
+        "hit_at_10": 0.357701,
+        "recall_at_10": 0.201426,
+        "precision_at_10": 0.052046,
+        "ndcg_at_10": 0.168086,
+        "coverage_at_10": 0.531276,
+        "recommended_unique_items": 4442,
+        "hierarchy_pair_rate_at_10": 0.0,
+        "empty_rec_rate": 0.006407,
+        "kapsam": 0.993593
+      },
+      "ortak": {
+        "users": 27003,
+        "hit_at_10": 0.33974,
+        "recall_at_10": 0.186937,
+        "precision_at_10": 0.047961,
+        "ndcg_at_10": 0.148959,
+        "coverage_at_10": 0.736036,
+        "recommended_unique_items": 6154,
+        "hierarchy_pair_rate_at_10": 0.0,
+        "empty_rec_rate": 0.0,
+        "kapsam": 1.0
+      }
+    },
+    "ham": {
+      "apriori": {
+        "users": 27003,
+        "hit_at_10": 0.103581,
+        "recall_at_10": 0.059895,
+        "precision_at_10": 0.0289,
+        "ndcg_at_10": 0.064116,
+        "coverage_at_10": 0.004425,
+        "recommended_unique_items": 37,
+        "hierarchy_pair_rate_at_10": 0.108543,
+        "empty_rec_rate": 0.816724,
+        "kapsam": 0.183276
+      },
+      "cf": {
+        "users": 27003,
+        "hit_at_10": 0.568011,
+        "recall_at_10": 0.392391,
+        "precision_at_10": 0.12553,
+        "ndcg_at_10": 0.309065,
+        "coverage_at_10": 0.404975,
+        "recommended_unique_items": 3386,
+        "hierarchy_pair_rate_at_10": 0.873421,
+        "empty_rec_rate": 0.042736,
+        "kapsam": 0.957264
+      },
+      "icerik": {
+        "users": 27003,
+        "hit_at_10": 0.412732,
+        "recall_at_10": 0.245083,
+        "precision_at_10": 0.069415,
+        "ndcg_at_10": 0.177181,
+        "coverage_at_10": 0.802894,
+        "recommended_unique_items": 6713,
+        "hierarchy_pair_rate_at_10": 0.970337,
+        "empty_rec_rate": 0.0,
+        "kapsam": 1.0
+      },
+      "ease": {
+        "users": 27003,
+        "hit_at_10": 0.64141,
+        "recall_at_10": 0.449468,
+        "precision_at_10": 0.137596,
+        "ndcg_at_10": 0.348794,
+        "coverage_at_10": 0.537137,
+        "recommended_unique_items": 4491,
+        "hierarchy_pair_rate_at_10": 0.971151,
+        "empty_rec_rate": 0.004407,
+        "kapsam": 0.995593
+      },
+      "ortak": {
+        "users": 27003,
+        "hit_at_10": 0.624079,
+        "recall_at_10": 0.432681,
+        "precision_at_10": 0.132593,
+        "ndcg_at_10": 0.328208,
+        "coverage_at_10": 0.762229,
+        "recommended_unique_items": 6373,
+        "hierarchy_pair_rate_at_10": 0.99026,
+        "empty_rec_rate": 0.0,
+        "kapsam": 1.0
+      }
+    }
+  },
+  "ortusme": {
+    "temiz": {
+      "apriori|cf": {
+        "oran": 0.9565,
+        "tohum": 23
+      },
+      "apriori|icerik": {
+        "oran": 0.5652,
+        "tohum": 23
+      },
+      "apriori|ease": {
+        "oran": 1.0,
+        "tohum": 23
+      },
+      "cf|icerik": {
+        "oran": 0.2344,
+        "tohum": 2370
+      },
+      "cf|ease": {
+        "oran": 0.8221,
+        "tohum": 2370
+      },
+      "icerik|ease": {
+        "oran": 0.1558,
+        "tohum": 3176
+      }
+    },
+    "ham": {
+      "apriori|cf": {
+        "oran": 0.9276,
+        "tohum": 38
+      },
+      "apriori|icerik": {
+        "oran": 0.4991,
+        "tohum": 38
+      },
+      "apriori|ease": {
+        "oran": 1.0,
+        "tohum": 38
+      },
+      "cf|icerik": {
+        "oran": 0.3623,
+        "tohum": 2560
+      },
+      "cf|ease": {
+        "oran": 0.8585,
+        "tohum": 2560
+      },
+      "icerik|ease": {
+        "oran": 0.2546,
+        "tohum": 3216
+      }
+    }
+  },
+  "secenek": [
+    {
+      "yontem": "apriori",
+      "secenek": "Kaldıraca göre sırala",
+      "secili": true,
+      "hit_at_10": 0.019146,
+      "ndcg_at_10": 0.012385,
+      "kapsam": 0.069992
+    },
+    {
+      "yontem": "apriori",
+      "secenek": "Güvene göre sırala",
+      "secili": false,
+      "hit_at_10": 0.019442,
+      "ndcg_at_10": 0.012653,
+      "kapsam": 0.069992
+    },
+    {
+      "yontem": "cf",
+      "secenek": "Kosinüs",
+      "secili": true,
+      "hit_at_10": 0.287709,
+      "ndcg_at_10": 0.134896,
+      "kapsam": 0.896086
+    },
+    {
+      "yontem": "cf",
+      "secenek": "Jaccard",
+      "secili": false,
+      "hit_at_10": 0.28345,
+      "ndcg_at_10": 0.136264,
+      "kapsam": 0.884013
+    },
+    {
+      "yontem": "icerik",
+      "secenek": "Ad + üst kodlar",
+      "secili": true,
+      "hit_at_10": 0.148354,
+      "ndcg_at_10": 0.055439,
+      "kapsam": 0.996371
+    },
+    {
+      "yontem": "icerik",
+      "secenek": "Yalnız ad",
+      "secili": false,
+      "hit_at_10": 0.105544,
+      "ndcg_at_10": 0.038204,
+      "kapsam": 0.981706
+    },
+    {
+      "yontem": "ease",
+      "secenek": "λ = 100",
+      "secili": false,
+      "hit_at_10": 0.357516,
+      "ndcg_at_10": 0.165609,
+      "kapsam": 0.999074
+    },
+    {
+      "yontem": "ease",
+      "secenek": "λ = 1.000",
+      "secili": true,
+      "hit_at_10": 0.357701,
+      "ndcg_at_10": 0.168086,
+      "kapsam": 0.993593
+    },
+    {
+      "yontem": "ease",
+      "secenek": "λ = 5.000",
+      "secili": false,
+      "hit_at_10": 0.323297,
+      "ndcg_at_10": 0.15337,
+      "kapsam": 0.934155
+    }
+  ]
+}
